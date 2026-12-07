@@ -14,7 +14,7 @@ Funciona sin internet.
 
 O escanea el código con tu teléfono · *Or scan the code with your phone:*
 
-<img src="qr-descarga.png" alt="QR para descargar la app" width="240">
+<img src="qr-descarga.png" alt="QR para descargar la app" width="340">
 
 ## Instalar · Install
 
